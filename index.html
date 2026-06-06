@@ -1,0 +1,393 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>John Lester Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+  <!-- PARTICLES -->
+  <div class="particles"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="logo">
+      <div class="logo-box">JL</div>
+
+      <div>
+        <h3>JOHN LESTER</h3>
+        <span>GRAPHIC DESIGNER</span>
+      </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Skills</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="menu-btn" id="menuBtn">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <p class="intro">HELLO, I'M</p>
+
+      <h1>
+        JOHN LESTER <br>
+        <span>E. BALASABAS</span>
+      </h1>
+
+      <h3 class="typing">
+        <span id="typing-text"></span>
+      </h3>
+
+      <p class="description">
+        I create visual experiences that inspire,
+        communicate, and leave a lasting impression.
+        Specializing in graphic design, poster design,
+        social media creatives, and visual storytelling.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#works" class="btn primary-btn">
+          VIEW MY WORKS
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <!-- <a href="#" class="btn secondary-btn">
+          DOWNLOAD CV
+          <i class="fa-solid fa-download"></i>
+        </a> -->
+
+      </div>
+
+      <div class="socials">
+
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+        <!-- <a href="#"><i class="fa-brands fa-linkedin-in"></i></a> -->
+
+        <a href="#"><i class="fa-regular fa-envelope"></i></a>
+
+      </div>
+
+    </div>
+
+    <!-- IMAGE -->
+    <div class="hero-image">
+
+      <div class="circle"></div>
+
+      <img src="images/john.png" alt="Profile"/>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+
+    <div class="section-title">
+      <span>ABOUT ME</span>
+      <h2>Creative Designer & Developer</h2>
+    </div>
+
+    <div class="about-container">
+
+      <div class="about-text">
+        <p>
+          A passionate Graphic Designer and Computer Science graduate
+          with a strong foundation in programming and visual design.
+          I combine creativity with logic to create impactful visuals
+          and modern digital experiences.
+        </p>
+
+        <p>
+          I believe that great design is not just about aesthetics.
+          It is about solving problems and creating meaningful
+          user experiences.
+        </p>
+
+        <a href="#" class="btn primary-btn">
+          READ MORE
+        </a>
+
+      </div>
+
+      <!-- CARDS -->
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <i class="fa-solid fa-pen-ruler"></i>
+          <h3>GRAPHIC DESIGN</h3>
+          <p>Branding, Layout, Print & Digital</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-desktop"></i>
+          <h3>UI/UX DESIGN</h3>
+          <p>Web & App Design</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>DEVELOPMENT</h3>
+          <p>HTML, CSS, JavaScript, PHP</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h3>CREATIVE SOLUTIONS</h3>
+          <p>Ideas that connect & inspire</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- WORKS -->
+  <section class="works section" id="works">
+
+    <div class="section-title">
+      <span>FEATURED WORKS</span>
+      <h2>Recent Projects</h2>
+    </div>
+
+    <div class="works-grid">
+
+      <div class="work-card">
+        <img src="images/1.png" alt="">
+        <div class="overlay">
+          <h3>QR CODE</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/2.png" alt="">
+        <div class="overlay">
+          <h3>CAS EXECOMM</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/3.png" alt="">
+        <div class="overlay">
+          <h3>COMSCI ESSENTIALS</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/4.png" alt="">
+        <div class="overlay">
+          <h3>SPEED CODING</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/5.png" alt="">
+        <div class="overlay">
+          <h3>GRADUATION PUBMAT</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/6.png" alt="">
+        <div class="overlay">
+          <h3>FOOTBALL PUBMAT</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/7.png" alt="">
+        <div class="overlay">
+          <h3>FORMAL PUBMAT</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/8.png" alt="">
+        <div class="overlay">
+          <h3>BRIGADA PUBMAT</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/9.png" alt="">
+        <div class="overlay">
+          <h3>MOTIVATION POSTER</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/10.png" alt="">
+        <div class="overlay">
+          <h3>COMSCILUBONG</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/11.png" alt="">
+        <div class="overlay">
+          <h3>IMMACUKATE CONCEPTION</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/12.png" alt="">
+        <div class="overlay">
+          <h3>FILM POSTER</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/13.png" alt="">
+        <div class="overlay">
+          <h3>CAMPAIGN MATERIAL</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/14.png" alt="">
+        <div class="overlay">
+          <h3>CAMPAIGN MATERIAL</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/15.png" alt="">
+        <div class="overlay">
+          <h3>WOMENS MONTH</h3>
+        </div>
+      </div>
+
+       <div class="work-card">
+        <img src="images/16.png" alt="">
+        <div class="overlay">
+          <h3>SIBOL LOGO</h3>
+        </div>
+    </div>
+
+      <div class="work-card">
+        <img src="images/17.png" alt="">
+        <div class="overlay">
+          <h3>FORMAL PUBMAT</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/18.png" alt="">
+        <div class="overlay">
+          <h3> GENERAL ASSEMBLY</h3>
+        </div>
+      </div>
+
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+
+    <div class="stat-box">
+      <h2>50+</h2>
+      <p>Projects Completed</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>30+</h2>
+      <p>Happy Clients</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>2+</h2>
+      <p>Years Experience</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>10+</h2>
+      <p>Graphics Projects</p>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+
+    <div class="contact-left">
+
+      <span>LET'S WORK</span>
+
+      <h2>TOGETHER</h2>
+
+      <p>
+        I'm always open to new opportunities and exciting
+        projects. Let's create something amazing together.
+      </p>
+
+    </div>
+
+    <div class="contact-right">
+
+      <form>
+
+        <div class="input-group">
+          <input type="text" placeholder="Your Name">
+          <input type="email" placeholder="Your Email">
+        </div>
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button class="btn primary-btn">
+          SEND MESSAGE
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <p>© 2025 John Lester E. Balasabas. All Rights Reserved.</p>
+
+  </footer>
+
+  <!-- SCROLL TOP -->
+  <button id="scrollTopBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
